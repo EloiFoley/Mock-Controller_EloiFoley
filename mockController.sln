@@ -4,9 +4,6 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 VisualStudioVersion = 17.6.33829.357
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "mock", "mockController\mock.csproj", "{EEB7CB25-07D5-4951-B314-C16E41189451}"
-	ProjectSection(ProjectDependencies) = postProject
-		{C2B2034D-658F-4AF8-B55D-42854B82E513} = {C2B2034D-658F-4AF8-B55D-42854B82E513}
-	EndProjectSection
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "mockTests", "mockTests\mockTests.csproj", "{C2B2034D-658F-4AF8-B55D-42854B82E513}"
 EndProject
